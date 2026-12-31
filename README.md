@@ -92,8 +92,18 @@ The [reproducibility guide](doc/REPRODUCIBILITY_GUIDE.md) explains how to regene
 - [Comparative results, reader-budget sensitivity and resource costs](doc/RESULTS_AND_FINDINGS.md)
 - [Public release inventory](doc/PUBLICATION_INVENTORY.md)
 
+## AI assistance and data provenance
+
+HT, the project owner, directed the research, approved the methodological decisions and takes responsibility for the findings. OpenAI’s ChatGPT assisted with research planning, experimental design, interpretation and documentation. Codex assisted with software implementation, synthetic corpus generation, testing, refactoring and technical review.
+
+Both [Station Returns](doc/BENCHMARKS.md#interpret-the-original-comparison) and [Orchard Relay](benchmark/DATA_CARD.md) are synthetic datasets created for this project with Codex assistance. Their organisations, events and operational records are fictional. Station Returns supplied the research data. Orchard Relay is a separate demonstration.
+
+In the held-out comparison, two AI reviewers independently assessed answers with method labels hidden. Their judgments were reconciled before unblinding. In the separate reader-budget trial, a third AI reviewer independently reconciled the two blinded reviews. Neither study used human adjudication. AI reviewers can share errors even when they agree. See the [scoring methodology](doc/METHODOLOGY.md#how-are-answers-and-evidence-scored).
+
+Use of these tools implies no endorsement, sponsorship or independent validation by OpenAI.
+
 ## Licence and scope
 
-HT developed this project with OpenAI Codex assistance. The [MIT licence](LICENSE) covers original lab code, tests, examples, documentation, figures, configurations, original expression in the aggregates and tables, and the Orchard Relay reports, manifests, questions and reference annotations. Preserve the copyright and permission notice in copies or substantial portions.
+The [MIT licence](LICENSE) covers original lab code, tests, examples, documentation, figures, configurations, original expression in the aggregates and tables, and the Orchard Relay reports, manifests, questions and reference annotations. Preserve the copyright and permission notice in copies or substantial portions.
 
 Station Returns has a separate corpus-only MIT notice preserving earlier rights. Research questions, gold annotations and private records remain outside both packages. Facts, public-domain material and [third-party works, models, trademarks and services](THIRD_PARTY_NOTICES.md) fall outside the lab grant.
