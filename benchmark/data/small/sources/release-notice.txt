@@ -1,0 +1,4 @@
+Orchard Relay Cooperative | Release instructions
+The preliminary September notice named Maple Shed as the dispatch point.
+The corrected October notice superseded September and names Larch Shed as the dispatch point.
+The instructions above apply to the common autumn release.

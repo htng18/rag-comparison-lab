@@ -1,0 +1,64 @@
+{
+  "benchmark": "orchard-relay-v1",
+  "corpora": {
+    "small": {
+      "manifest": "data/small/manifest.json",
+      "sha256": "39177b4d30280d8a63c07628d5021725859479b5f7ebcaea6a5ad3ab0daf35d3"
+    },
+    "large": {
+      "manifest": "data/large/manifest.json",
+      "sha256": "836df33db109e75de5c142100117c4d9d326b7735f4ac7c5898508a93f2f4623"
+    }
+  },
+  "questions_sha256": "ba52779ef4d8f3ca99c761725ad21e5011c84f1f341e36ff3328eb02ec1bd61d",
+  "references_sha256": "9ffad30cd3a960cf560f73c0482bdaa9b14ddea41d0807d962e652d046b32fda",
+  "profile": "expanded-mixed-v1",
+  "evidence": {
+    "passage_limit": 5,
+    "evidence_token_limit": 3000
+  },
+  "queries": {
+    "vector": {
+      "requests": 3,
+      "tokens": 9000,
+      "seconds": 150
+    },
+    "hybrid": {
+      "requests": 3,
+      "tokens": 9000,
+      "seconds": 150
+    },
+    "contextual": {
+      "requests": 3,
+      "tokens": 9000,
+      "seconds": 150
+    },
+    "graph": {
+      "requests": 16,
+      "tokens": 16000,
+      "seconds": 150
+    },
+    "agentic": {
+      "requests": 6,
+      "tokens": 18000,
+      "seconds": 150
+    }
+  },
+  "builds": {
+    "vector": {
+      "requests": 12,
+      "tokens": 8000,
+      "seconds": 180
+    },
+    "contextual": {
+      "requests": 36,
+      "tokens": 60000,
+      "seconds": 300
+    },
+    "graph": {
+      "requests": 400,
+      "tokens": 200000,
+      "seconds": 600
+    }
+  }
+}

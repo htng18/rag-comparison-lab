@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "corpus_id": "orchard-relay-large",
+  "corpus_version": "orchard-relay-v1",
+  "documents_root": "sources",
+  "documents": [
+    {
+      "document_id": "spring-register",
+      "filename": "spring-register.txt",
+      "sha256": "5772ccb878219d4d14009e6c53f100c7fdfb450fe053db2a4f9a08739e7a9eec"
+    },
+    {
+      "document_id": "test-log",
+      "filename": "test-log.txt",
+      "sha256": "0ef199e7add6e057b1d31182cf9f974d9d5139b0eb530f8285e663588fe347e8"
+    },
+    {
+      "document_id": "carrier-catalogue",
+      "filename": "carrier-catalogue.txt",
+      "sha256": "c727fc6227e21037d9a071e2e95fe2a0bc75af5826f9a8ac808ccba12e4dc55d"
+    },
+    {
+      "document_id": "landing-register",
+      "filename": "landing-register.txt",
+      "sha256": "8e225ec4d7caa2f356c5dc51dac7863895aabf3ebdfa97e2d6dfe0aac9ecc28e"
+    },
+    {
+      "document_id": "release-notice",
+      "filename": "release-notice.txt",
+      "sha256": "3ec75799bcae8704d28f9c8a701254b4f9028a4a753c1cf2984ea4bb33b834f1"
+    },
+    {
+      "document_id": "autumn-register",
+      "filename": "autumn-register.txt",
+      "sha256": "9558c899bbd87802a15a756690e85391f599b789c41f0c001cb64488672a76d6"
+    },
+    {
+      "document_id": "carrier-maintenance",
+      "filename": "carrier-maintenance.txt",
+      "sha256": "9d815e4155e6f26f4c57189f5fad62692ea6573e70b48cc8d02eec9ecb8c7d5c"
+    },
+    {
+      "document_id": "training-notice",
+      "filename": "training-notice.txt",
+      "sha256": "44d35f2eda2841a4ac94038ae83b685205d7353bbc09ad9aa078bd340dd58068"
+    },
+    {
+      "document_id": "visitor-book",
+      "filename": "visitor-book.txt",
+      "sha256": "b309cba6d0a56496ad742d7f0c48b727abd2173ab5656d59b17a134ca1efb643"
+    }
+  ]
+}

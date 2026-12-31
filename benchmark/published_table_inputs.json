@@ -1,0 +1,169 @@
+{
+  "paired_counts": [
+    [
+      "Prespecified contrast",
+      "Small W/T/L",
+      "Large W/T/L",
+      "Paired grounded difference (pp)",
+      "Descriptive 95% interval (pp)",
+      "Holm-adjusted p"
+    ],
+    [
+      "Hybrid − Vector",
+      "4/13/1",
+      "2/15/1",
+      "+11.1",
+      "−5.6 to +27.8",
+      "1.0000"
+    ],
+    [
+      "Contextual − Hybrid",
+      "0/17/1",
+      "3/14/1",
+      "+2.8",
+      "−8.3 to +13.9",
+      "1.0000"
+    ],
+    [
+      "Agentic Hybrid − Hybrid",
+      "0/18/0",
+      "2/15/1",
+      "+2.8",
+      "−5.6 to +11.1",
+      "1.0000"
+    ],
+    [
+      "GraphRAG − Vector",
+      "1/16/1",
+      "0/16/2",
+      "−5.6",
+      "−19.4 to +5.6",
+      "1.0000"
+    ],
+    [
+      "GraphRAG − Hybrid",
+      "1/13/4",
+      "1/13/4",
+      "−16.7",
+      "−36.1 to +2.8",
+      "0.9375"
+    ]
+  ],
+  "replay_context_tokens": [
+    [
+      "Replay budget",
+      "Complete evidence, all methods / 180",
+      "GraphRAG complete / 36",
+      "Median serialized evidence tokens, all 240 contexts"
+    ],
+    [
+      "5 passages / 3,000 tokens",
+      "156",
+      "25",
+      "2,072"
+    ],
+    [
+      "10 / 3,000",
+      "163",
+      "29",
+      "2,917"
+    ],
+    [
+      "10 / 6,000",
+      "167",
+      "31",
+      "4,140"
+    ]
+  ],
+  "query_timing": [
+    [
+      "Held-out timing by operation, median / p95 in seconds",
+      "Retrieval and selection",
+      "Reader input count",
+      "Reader generation",
+      "Unallocated trace time"
+    ],
+    [
+      "Vector",
+      "0.224 / 0.481",
+      "0.174 / 0.303",
+      "0.941 / 1.725",
+      "0.095 / 0.137"
+    ],
+    [
+      "Hybrid",
+      "0.258 / 0.472",
+      "0.165 / 0.207",
+      "0.929 / 1.856",
+      "0.106 / 0.139"
+    ],
+    [
+      "Contextual",
+      "0.272 / 0.311",
+      "0.172 / 0.248",
+      "0.896 / 2.023",
+      "0.115 / 0.169"
+    ],
+    [
+      "GraphRAG",
+      "1.758 / 2.514",
+      "0.172 / 0.246",
+      "0.894 / 1.552",
+      "0.828 / 1.213"
+    ],
+    [
+      "Agentic Hybrid",
+      "1.552 / 2.727",
+      "0.174 / 0.247",
+      "0.961 / 1.546",
+      "0.117 / 0.143"
+    ]
+  ],
+  "index_builds": [
+    [
+      "Successful index builds aggregated across the two sizes",
+      "Requests",
+      "Inference tokens",
+      "Native seconds",
+      "Observed USD",
+      "Ordinary-input USD",
+      "Nominal vector bytes"
+    ],
+    [
+      "Shared original for Vector, Hybrid and Agentic Hybrid",
+      "424",
+      "145,345",
+      "86.080",
+      "0.002906900",
+      "0.00290690",
+      "2,605,056"
+    ],
+    [
+      "Contextual",
+      "1,272",
+      "663,310",
+      "553.931",
+      "0.066099405",
+      "0.06268092",
+      "2,605,056"
+    ],
+    [
+      "GraphRAG",
+      "11,717",
+      "2,290,408",
+      "4,970.438",
+      "0.317258715",
+      "0.36445064",
+      "33,779,712"
+    ],
+    [
+      "**Total**",
+      "**13,413**",
+      "**3,099,063**",
+      "**5,610.449**",
+      "**0.386265020**",
+      "**0.43003846**",
+      "**38,989,824**"
+    ]
+  ]
+}

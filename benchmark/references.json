@@ -1,0 +1,97 @@
+{
+  "P01": {
+    "answerable": true,
+    "family": "exact quantity",
+    "reference_answer": "Alder received 42 seed trays in spring.",
+    "components": {
+      "receiving": "The answer gives 42 received trays for Alder in spring."
+    },
+    "evidence_groups": {
+      "receiving": [
+        [
+          {
+            "document_id": "spring-register",
+            "quote": "The Alder station received 42 seed trays in spring."
+          }
+        ]
+      ]
+    }
+  },
+  "P02": {
+    "answerable": true,
+    "family": "scope and entity",
+    "reference_answer": "Birch tested 18 trays in spring.",
+    "components": {
+      "tested": "The answer gives 18 tested trays for Birch in spring."
+    },
+    "evidence_groups": {
+      "tested": [
+        [
+          {
+            "document_id": "test-log",
+            "quote": "Birch tested 18 trays in spring."
+          }
+        ]
+      ]
+    }
+  },
+  "P03": {
+    "answerable": true,
+    "family": "dependent join",
+    "reference_answer": "Transfer T-83 was assigned FL-2, which landed at Wren Shed.",
+    "components": {
+      "carrier": "The answer links T-83 to FL-2.",
+      "landing": "The answer identifies Wren Shed as the landing shed for FL-2."
+    },
+    "evidence_groups": {
+      "carrier": [
+        [
+          {
+            "document_id": "carrier-catalogue",
+            "quote": "Transfer T-83 was assigned carrier code FL-2."
+          }
+        ]
+      ],
+      "landing": [
+        [
+          {
+            "document_id": "landing-register",
+            "quote": "Carrier FL-2 landed at Wren Shed."
+          }
+        ]
+      ]
+    }
+  },
+  "P04": {
+    "answerable": true,
+    "family": "source precedence",
+    "reference_answer": "Larch Shed is the corrected October dispatch point.",
+    "components": {
+      "dispatch": "The answer identifies Larch Shed as the current dispatch point."
+    },
+    "evidence_groups": {
+      "dispatch": [
+        [
+          {
+            "document_id": "release-notice",
+            "quote": "The corrected October notice superseded September and names Larch Shed as the dispatch point."
+          }
+        ]
+      ]
+    }
+  },
+  "P05": {
+    "answerable": false,
+    "family": "missing quantity",
+    "reference_answer": "Abstain. The receiving register gives a count and the panel contains no mass.",
+    "components": {},
+    "evidence_groups": {}
+  },
+  "P06": {
+    "answerable": false,
+    "family": "missing link",
+    "reference_answer": "Abstain. No carrier or landing is recorded for that transfer.",
+    "components": {},
+    "evidence_groups": {}
+  }
+}

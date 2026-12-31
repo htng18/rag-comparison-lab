@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+/results/
+.tokenizer-cache/
+/data/station-returns/
+/FINAL_PUBLICATION_REVIEW.md
+/PLAN.md
+/PROJECT_STATE.md

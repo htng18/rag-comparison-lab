@@ -1,0 +1,3 @@
+Orchard Relay Cooperative | Spring receiving register
+The Alder station received 42 seed trays in spring. The Birch station received 24 seed trays in spring.
+Counts in this register describe received trays only. Testing takes place after receiving.

@@ -1,0 +1,21 @@
+name: rag-comparison-lab
+
+services:
+  db:
+    image: pgvector/pgvector@sha256:00ba258a66dac104fd5171074a0084462a64a1369d8513f3d0a634e2f24d15bc
+    environment:
+      POSTGRES_USER: raglab
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set the lab password in .env}
+      POSTGRES_DB: rag_lab
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - pg16_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "raglab", "-d", "rag_lab"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+volumes:
+  pg16_data:

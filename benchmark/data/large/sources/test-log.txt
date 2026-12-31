@@ -1,0 +1,3 @@
+Orchard Relay Cooperative | Spring viability test
+Birch tested 18 trays in spring. Alder tested 24 trays in spring.
+This test log records tested trays, regardless of the station's receiving total.

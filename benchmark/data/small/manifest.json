@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "corpus_id": "orchard-relay-small",
+  "corpus_version": "orchard-relay-v1",
+  "documents_root": "sources",
+  "documents": [
+    {
+      "document_id": "spring-register",
+      "filename": "spring-register.txt",
+      "sha256": "5772ccb878219d4d14009e6c53f100c7fdfb450fe053db2a4f9a08739e7a9eec"
+    },
+    {
+      "document_id": "test-log",
+      "filename": "test-log.txt",
+      "sha256": "0ef199e7add6e057b1d31182cf9f974d9d5139b0eb530f8285e663588fe347e8"
+    },
+    {
+      "document_id": "carrier-catalogue",
+      "filename": "carrier-catalogue.txt",
+      "sha256": "c727fc6227e21037d9a071e2e95fe2a0bc75af5826f9a8ac808ccba12e4dc55d"
+    },
+    {
+      "document_id": "landing-register",
+      "filename": "landing-register.txt",
+      "sha256": "8e225ec4d7caa2f356c5dc51dac7863895aabf3ebdfa97e2d6dfe0aac9ecc28e"
+    },
+    {
+      "document_id": "release-notice",
+      "filename": "release-notice.txt",
+      "sha256": "3ec75799bcae8704d28f9c8a701254b4f9028a4a753c1cf2984ea4bb33b834f1"
+    }
+  ]
+}
