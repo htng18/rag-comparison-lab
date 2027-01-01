@@ -26,7 +26,7 @@ A [grounded answer](doc/EVALUATION_METRICS.md) had to be valid, correct and comp
 
 **Hybrid is a useful reference for this workload.** It reused Vector’s index, delivered complete evidence in 34/36 cases and had the lowest modeled query cost under observed caching. Agentic Hybrid grounded one more answer at **15.3× the query cost**. Repricing the same language-model input at ordinary rates made Vector and Contextual cheaper than Hybrid.
 
-None of the five prespecified comparisons of grounded answers reached statistical significance after Holm adjustment. The defaults failed a separate validation check. Each condition ran once. Two blinded AI reviews with reconciliation supplied the grades and could share errors. [Study design and limitations](doc/METHODOLOGY.md)
+None of the five prespecified comparisons of grounded answers reached statistical significance after Holm adjustment. The defaults failed a separate validation check. Each condition ran once. See the [experimental limitations](doc/LIMITATIONS.md) before applying these findings to another workload.
 
 ## Does corpus size matter?
 
